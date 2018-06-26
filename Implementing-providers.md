@@ -2,7 +2,7 @@
 
 This page is a collection of the functionality needed when implementing a provider:
 
-Keep the url paths consistent between providers (using the lib `provider-urls` for generating them in different places).
+Keep the url paths consistent between providers.
 
 Auth/Login:
 - [ ] Login (GET <provider>/auth/start) - Initiate an authorization flow
