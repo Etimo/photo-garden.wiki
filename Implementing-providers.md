@@ -7,6 +7,9 @@ Keep the url paths consistent between providers.
 Auth/Login:
 - [ ] Login (GET <provider>/auth/start) - Initiate an authorization flow
 - [ ] Auth callback (GET <provider>/auth/finish) - Finish an authorization flow
+  - [ ] Handle successful auth
+  - [ ] Handle declined auth
+  - [ ] Handle other error
 
 Subscription (push):
 - [ ] Enable subscription of data (webhooks) (POST <provider>/subscription)
@@ -21,6 +24,9 @@ The following providers are implemented in some ways.
 
 - [X] Login
 - [X] Auth callback
+  - [ ] Handle successful auth
+  - [ ] Handle declined auth
+  - [ ] Handle other error
 - [ ] Enable subscription
 - [ ] Disable subscription
 - [ ] Webhook data
@@ -29,6 +35,9 @@ The following providers are implemented in some ways.
 
 - [X] Login
 - [X] Auth callback
+  - [ ] Handle successful auth
+  - [ ] Handle declined auth
+  - [ ] Handle other error
 - [ ] Enable subscription
 - [ ] Disable subscription
 - [ ] Webhook data
@@ -37,6 +46,9 @@ The following providers are implemented in some ways.
 
 - [X] Login
 - [X] Auth callback
+  - [ ] Handle successful auth
+  - [ ] Handle declined auth
+  - [ ] Handle other error
 - [ ] Enable subscription
 - [ ] Disable subscription
 - [ ] Webhook data
