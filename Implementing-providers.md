@@ -24,7 +24,7 @@ The following providers are implemented in some ways.
 
 - [X] Login
 - [X] Auth callback
-  - [ ] Handle successful auth
+  - [X] Handle successful auth
   - [ ] Handle declined auth
   - [ ] Handle other error
 - [ ] Enable subscription
@@ -35,7 +35,7 @@ The following providers are implemented in some ways.
 
 - [X] Login
 - [X] Auth callback
-  - [ ] Handle successful auth
+  - [X] Handle successful auth
   - [ ] Handle declined auth
   - [ ] Handle other error
 - [ ] Enable subscription
@@ -46,7 +46,7 @@ The following providers are implemented in some ways.
 
 - [X] Login
 - [X] Auth callback
-  - [ ] Handle successful auth
+  - [X] Handle successful auth
   - [ ] Handle declined auth
   - [ ] Handle other error
 - [ ] Enable subscription
